@@ -7,7 +7,7 @@ using QP.ConfigurationService.Services;
 using Microsoft.IdentityModel.Tokens;
 using System.Text;
 using Microsoft.Extensions.Hosting;
-using Microsoft.OpenApi.Models;
+using Microsoft.OpenApi;
 
 namespace QP.ConfigurationService
 {
@@ -53,22 +53,10 @@ namespace QP.ConfigurationService
                     In = ParameterLocation.Header,
                     Scheme = schemeName
                 };
-                c.AddSecurityDefinition(schemeName, scheme); 
-                c.AddSecurityRequirement(new OpenApiSecurityRequirement()
+                c.AddSecurityDefinition(schemeName, scheme);
+                c.AddSecurityRequirement(document => new OpenApiSecurityRequirement
                 {
-                    { new OpenApiSecurityScheme
-                        {
-                            Reference = new OpenApiReference
-                            {
-                                Type = ReferenceType.SecurityScheme,
-                                Id = schemeName
-                            },
-                            Scheme = "oauth2",
-                            Name = schemeName,
-                            In = ParameterLocation.Header,
-                        },
-                        new List<string>()
-                    } 
+                    [new OpenApiSecuritySchemeReference(schemeName, document)] = new List<string>()
                 });
             });
 

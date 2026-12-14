@@ -11,6 +11,11 @@
 
 ## История тегов (версий)
 
+### 1.2.0.0
+
+* Обновление до .NET 10
+* Обновлены nuget-пакеты `Microsoft.AspNetCore.Authentication.JwtBearer`, `Swashbuckle.AspNetCore`
+
 #### 1.1.1.0
 
 * Обновление библиотек Refit и Microsoft.AspNetCore.Authentication.JwtBearer

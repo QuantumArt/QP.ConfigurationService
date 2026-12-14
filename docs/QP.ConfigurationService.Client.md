@@ -10,6 +10,10 @@
 
 ## История версий
 
+### QP.ConfigurationService.Client.0.4.0
+
+* Обновлён nuget-пакет `System.Runtime.Caching` до 10.x (линейка .NET 10)
+
 ### QP.ConfigurationService.Client.0.3.1
 
 Обновление библиотеки Refit 
