@@ -15,6 +15,7 @@
 
 * Обновление до .NET 10
 * Обновлены nuget-пакеты `Microsoft.AspNetCore.Authentication.JwtBearer`, `Swashbuckle.AspNetCore`
+* Обновлены библиотеки NLog до 6.2.2 и `NLog.Web.AspNetCore` до 6.3.0
 
 #### 1.1.1.0
 
